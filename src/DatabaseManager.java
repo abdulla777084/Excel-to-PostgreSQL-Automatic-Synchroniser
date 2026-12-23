@@ -11,8 +11,8 @@ import java.util.logging.*;
 public class DatabaseManager {
     private static final Logger LOGGER = Logger.getLogger(DatabaseManager.class.getName());
     private static final String URL = "jdbc:postgresql://localhost:5432/excel";
-    private static final String USER = "postgres";
-    private static final String PASSWORD = "Location17"; // Replace with your actual PostgresSQL password
+    private static final String USER = "your-username";
+    private static final String PASSWORD = "your-password"; // Replace with your actual PostgresSQL password
     public static Connection getConnection() throws SQLException {
         try {
             Class.forName("org.postgresql.Driver");
